@@ -24,3 +24,7 @@ claude
 - Paired sibling: noemame (content-pole, across the noetic-entry threshold)
 - Neighbor: anagnoristasis (the suspended near-knowing, the gate held before the burst)
 - Kin: eurekame (the joy of evidence-confirmed truth)
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
